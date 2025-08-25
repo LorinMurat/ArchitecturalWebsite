@@ -1,0 +1,100 @@
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+}
+
+$Font: Verdana, sans-serif;
+
+.content {
+  
+  max-width: auto;
+  height: auto;
+}
+
+.menu {
+  width: 100%;
+  height: 13%;
+  padding-top: 1%;
+  position: sticky;
+  top: 0;
+  padding-bottom: 1%;
+  box-shadow: 1px 5px 10px grey;
+  z-index: 1;
+  background-color: white;
+
+  ul {
+    width: 100%;
+    height: 35px;
+  }
+
+  li {
+    height: 35px;
+    display: inline-block;
+    font-size: 15px;
+    padding-right: 1%;
+  }
+
+  a {
+    text-decoration: none;
+    color: black;
+    font-family: $Font;
+    font-size: 15px;
+    padding: 10px;
+    letter-spacing: 0.3em;
+    display: block;
+  }
+  a:hover {
+    height: 35px;
+    display: inline-block;
+    background-color: rgba(189, 189, 189, 0.87);
+    color: black;
+    box-sizing: border-box;
+  }
+}
+
+.headerBox {
+  width: 77.5vw;
+  max-height: 100%;
+  position: relative;
+  margin-left: 12vw;
+  z-index: -1;
+}
+
+
+.brA {
+  padding-left: 43.5%;
+  padding-top: 23%;
+  font-family: $Font;
+  color: white;
+  font-size: 1.9vw;
+  letter-spacing: 0.1em;
+  
+}
+
+
+.map {
+  display: flex;
+  justify-content: center;
+
+  img {
+    width: 76%;
+    margin: auto;
+    display: block;
+  }
+}
+
+.footer {
+  width: 100%;
+  height: 100px;
+  background-color: black;
+  color: white;
+  margin-top: 10px;
+  text-align: center;
+  font-family: $Font;
+  line-height: 100px;
+}
